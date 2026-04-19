@@ -1,0 +1,78 @@
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style-type: none;
+  border-bottom: 1px solid #cbd5e1;
+  padding: 12px 0;
+}
+
+.todo-content {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.checkbox {
+  width: 18px;
+  height: 18px;
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.title {
+  color: #1e293b;
+  font-size: 16px;
+  margin: 0;
+}
+
+/* టెస్ట్ కేస్ కోసం చాలా ముఖ్యం */
+.completed .title {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.edit-input {
+  flex-grow: 1;
+  padding: 6px;
+  font-size: 16px;
+  border: 1px solid #ff8542;
+  border-radius: 4px;
+  margin-right: 10px;
+  outline: none;
+}
+
+.btn-container {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-btn,
+.save-btn {
+  background-color: transparent;
+  color: #ff8542;
+  border: 1px solid #ff8542;
+  padding: 5px 15px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background-color: transparent;
+  color: #ff0000;
+  border: 1px solid #ff0000;
+  padding: 5px 15px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #ffeeee;
+}
+
+.edit-btn:hover,
+.save-btn:hover {
+  background-color: #fff5f0;
+}
